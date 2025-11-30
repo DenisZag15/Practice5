@@ -1,0 +1,171 @@
+int main()
+{
+    setlocale(LC_CTYPE, "rus");
+
+    
+
+    //Задание 1
+
+    /*int height;
+    int speed;
+    std::cout << "Введите высоту: ";
+    std::cin >> height;
+    std::cout << "Введите скорость: ";
+    std::cin >> speed;
+    std::cout << "---Проверяем---\n";
+    if (750 <= speed <= 850 && 9000 <= speed <= 9500) 
+    {
+        std::cout << "Эшелон верный!";
+    }
+    else 
+    {
+        std::cout << "Эшелон неверный! Наберите нужную высоту или скорость!";
+    }
+
+    // Задание 2
+
+    int day;
+    std::cout << "Введите день месяца: ";
+    std::cin >> day;
+    std::cout << "---Проверяем---\n";
+    if (day % 6 == 0 || day % 7 == 0 || day - 5 <= 0) 
+    {
+        std::cout << "Выходной!";
+    }
+    else if (day - 8 >= 0 && day - 8 <= 2) 
+    {
+        std::cout << "Выходной!";
+    }
+    else if (day =< 0 || day > 31)
+    {
+        std::cout << "Нет такого дня в мае!";
+    }
+    else
+    {
+        std::cout << "Рабочий день!";
+    }
+
+    //Задание 3
+
+    int firstDay;
+    int day;
+    std::cout << "Введите каким днем в неделе (1-7) идет первый день в мае: ";
+    std::cin >> firstDay;
+    std::cout << "Введите день месяца: ";
+    std::cin >> day;
+    std::cout << "---Проверяем---\n";
+    if ((firstDay + day) % 7 == 0 || (firstDay + day) % 8 == 0 || day <= 5)
+    {
+        std::cout << "Выходной!";
+    }
+    else if (day - 8 >= 0 && day - 8 <= 2)
+    {
+        std::cout << "Выходной!";
+    }
+    else if (day <= 0 || day > 31)
+    {
+        std::cout << "Нет такого дня в мае!";
+    }
+    else
+    {
+        std::cout << "Рабочий день!";
+    }
+
+    //Задание 4
+
+    std::cout << "Здравствуйте, Василий. Введите сумму, которую хотите снять: ";
+    int amount;
+    std::cin >> amount;
+    int fiveThousand = amount / 5000;
+    int twoThousand = amount % 5000 / 2000;
+    int thousand = amount % 5000 % 2000 / 1000;
+    int fiveHundred = amount % 5000 % 2000 % 1000 / 500;
+    int twoHundred = amount % 5000 % 2000 % 1000 % 500 / 200;
+    int hundred = amount % 5000 % 2000 % 1000 % 500 % 200 / 100;
+    if (amount - (fiveThousand * 5000 + twoThousand * 2000 + thousand * 1000 + fiveHundred * 500 + twoHundred * 200 + hundred * 100) > 0)
+    {
+        std::cout << "Сумма должна быть кратна 5000, 2000, 1000, 500, 200, 100!";
+        return 0;
+    }
+    else if (amount > 150000)
+    {
+        std::cout << "Сумма должна выдачи быть не больше 150000 за транзакцию";
+        return 0;
+    }
+    if (fiveThousand > 0) 
+    {
+        std::cout << "5000 x " << fiveThousand << "\n";
+    }
+    if (twoThousand > 0)
+    {
+        std::cout << "2000 x " << twoThousand << "\n";
+    }
+    if (thousand > 0)
+    {
+        std::cout << "1000 x " << thousand << "\n";
+    }
+    if (fiveHundred > 0)
+    {
+        std::cout << "500 x " << fiveHundred << "\n";
+    }
+    if (twoHundred > 0)
+    {
+        std::cout << "200 x " << twoHundred << "\n";
+    }
+    if (hundred > 0)
+    {
+        std::cout << "100 x " << hundred << "\n";
+    }
+
+    // Задание 5
+
+    int a;
+    int b;
+    int c;
+    std::cout << "Введите размеры первой коробки:\n";
+    std::cin >> a >> b >> c;
+
+    int m;
+    int n;
+    int k;
+    std::cout << "Введите размеры второй коробки:\n";
+    std::cin >> m >> n >> k;
+
+    if ((a <= m && b <= n && c <= k) ||
+        (a <= m && c <= n && b <= k) ||
+        (b <= m && a <= n && c <= k) ||
+        (b <= m && c <= n && a <= k) ||
+        (c <= m && a <= n && b <= k) ||
+        (c <= m && b <= n && a <= k)) 
+    {
+        std::cout << "Можно";
+    }
+    else 
+    {
+        std::cout << "Нельзя";
+    }
+
+    //Задание 6
+
+    int birthDay;
+    int birthMonth;
+    int birthYear;
+    std::cout << "Введите дату, месяц и год рождения:\n";
+    std::cin >> birthDay >> birthMonth >> birthYear;
+
+    int dayNow;
+    int monthNow;
+    int yearNow;
+    std::cout << "Введите сегодняшнюю дату, месяц и год:\n";
+    std::cin >> dayNow >> monthNow >> yearNow;
+
+    if (yearNow - birthDay >= 17 && monthNow - birthMonth >= 0 && dayNow - birthDay > 0)
+    {
+        std::cout << "Выпить можно!\n";
+    }
+    else
+    {
+        std::cout << "Еще нельзя наливать!\n";
+    }*/
+
+}
